@@ -1,2 +1,2 @@
 **Wiki**
-* [Youtube Tutorial](https://www.youtube.com/watch?v=4B0XNThjO0E)
+* [How to Guide](https://github.com/wsjohnso7/guidetoABB/wiki/How-to-guide-for-create-wiki)
